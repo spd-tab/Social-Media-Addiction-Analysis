@@ -1,0 +1,459 @@
+{
+  "totals": {
+    "records": 705,
+    "avg_usage": 4.92,
+    "avg_sleep": 6.87,
+    "avg_mental_health": 6.23,
+    "avg_conflicts": 2.85,
+    "avg_addiction": 6.44,
+    "pct_affected_academics": 64.3,
+    "pct_high_or_severe": 57.9
+  },
+  "risk_distribution": [
+    {
+      "level": "Low",
+      "count": 100,
+      "pct": 14.2
+    },
+    {
+      "level": "Moderate",
+      "count": 197,
+      "pct": 27.9
+    },
+    {
+      "level": "High",
+      "count": 353,
+      "pct": 50.1
+    },
+    {
+      "level": "Severe",
+      "count": 55,
+      "pct": 7.8
+    }
+  ],
+  "score_distribution": [
+    {
+      "score": 2,
+      "count": 1
+    },
+    {
+      "score": 3,
+      "count": 16
+    },
+    {
+      "score": 4,
+      "count": 83
+    },
+    {
+      "score": 5,
+      "count": 136
+    },
+    {
+      "score": 6,
+      "count": 61
+    },
+    {
+      "score": 7,
+      "count": 209
+    },
+    {
+      "score": 8,
+      "count": 144
+    },
+    {
+      "score": 9,
+      "count": 55
+    }
+  ],
+  "platforms": [
+    {
+      "name": "Instagram",
+      "count": 249,
+      "avg_addiction": 6.55,
+      "avg_usage": 4.87,
+      "avg_sleep": 7.02,
+      "pct_affected": 69.1
+    },
+    {
+      "name": "TikTok",
+      "count": 154,
+      "avg_addiction": 7.43,
+      "avg_usage": 5.35,
+      "avg_sleep": 6.36,
+      "pct_affected": 93.5
+    },
+    {
+      "name": "Facebook",
+      "count": 123,
+      "avg_addiction": 5.67,
+      "avg_usage": 4.51,
+      "avg_sleep": 7.36,
+      "pct_affected": 30.1
+    },
+    {
+      "name": "WhatsApp",
+      "count": 54,
+      "avg_addiction": 7.46,
+      "avg_usage": 6.48,
+      "avg_sleep": 5.87,
+      "pct_affected": 100.0
+    },
+    {
+      "name": "Twitter",
+      "count": 30,
+      "avg_addiction": 5.5,
+      "avg_usage": 4.87,
+      "avg_sleep": 7.11,
+      "pct_affected": 36.7
+    },
+    {
+      "name": "LinkedIn",
+      "count": 21,
+      "avg_addiction": 3.81,
+      "avg_usage": 2.52,
+      "avg_sleep": 7.29,
+      "pct_affected": 0.0
+    },
+    {
+      "name": "WeChat",
+      "count": 15,
+      "avg_addiction": 6.07,
+      "avg_usage": 4.96,
+      "avg_sleep": 7.36,
+      "pct_affected": 53.3
+    },
+    {
+      "name": "Snapchat",
+      "count": 13,
+      "avg_addiction": 7.46,
+      "avg_usage": 5.09,
+      "avg_sleep": 5.71,
+      "pct_affected": 92.3
+    },
+    {
+      "name": "LINE",
+      "count": 12,
+      "avg_addiction": 3.0,
+      "avg_usage": 3.25,
+      "avg_sleep": 8.35,
+      "pct_affected": 0.0
+    },
+    {
+      "name": "KakaoTalk",
+      "count": 12,
+      "avg_addiction": 6.0,
+      "avg_usage": 4.73,
+      "avg_sleep": 7.05,
+      "pct_affected": 100.0
+    },
+    {
+      "name": "VKontakte",
+      "count": 12,
+      "avg_addiction": 5.0,
+      "avg_usage": 4.25,
+      "avg_sleep": 7.75,
+      "pct_affected": 0.0
+    },
+    {
+      "name": "YouTube",
+      "count": 10,
+      "avg_addiction": 6.1,
+      "avg_usage": 4.08,
+      "avg_sleep": 6.35,
+      "pct_affected": 30.0
+    }
+  ],
+  "gender": [
+    {
+      "name": "Female",
+      "count": 353,
+      "avg_addiction": 6.52,
+      "avg_usage": 5.01,
+      "avg_sleep": 6.82,
+      "pct_affected": 65.4
+    },
+    {
+      "name": "Male",
+      "count": 352,
+      "avg_addiction": 6.36,
+      "avg_usage": 4.83,
+      "avg_sleep": 6.92,
+      "pct_affected": 63.1
+    }
+  ],
+  "academic_level": [
+    {
+      "name": "Undergraduate",
+      "count": 353,
+      "avg_addiction": 6.49,
+      "avg_usage": 5.0,
+      "avg_sleep": 6.83,
+      "pct_affected": 64.9
+    },
+    {
+      "name": "Graduate",
+      "count": 325,
+      "avg_addiction": 6.24,
+      "avg_usage": 4.78,
+      "avg_sleep": 7.03,
+      "pct_affected": 61.2
+    },
+    {
+      "name": "High School",
+      "count": 27,
+      "avg_addiction": 8.04,
+      "avg_usage": 5.54,
+      "avg_sleep": 5.46,
+      "pct_affected": 92.6
+    }
+  ],
+  "age": [
+    {
+      "name": 20,
+      "count": 165,
+      "avg_addiction": 6.48,
+      "avg_usage": 4.93,
+      "avg_sleep": 6.86,
+      "pct_affected": 66.7
+    },
+    {
+      "name": 19,
+      "count": 163,
+      "avg_addiction": 6.65,
+      "avg_usage": 5.12,
+      "avg_sleep": 6.74,
+      "pct_affected": 68.7
+    },
+    {
+      "name": 21,
+      "count": 156,
+      "avg_addiction": 6.59,
+      "avg_usage": 4.95,
+      "avg_sleep": 6.87,
+      "pct_affected": 70.5
+    },
+    {
+      "name": 22,
+      "count": 147,
+      "avg_addiction": 6.1,
+      "avg_usage": 4.68,
+      "avg_sleep": 7.13,
+      "pct_affected": 55.1
+    },
+    {
+      "name": 23,
+      "count": 34,
+      "avg_addiction": 5.68,
+      "avg_usage": 4.51,
+      "avg_sleep": 6.94,
+      "pct_affected": 41.2
+    },
+    {
+      "name": 24,
+      "count": 26,
+      "avg_addiction": 6.12,
+      "avg_usage": 5.05,
+      "avg_sleep": 6.85,
+      "pct_affected": 53.8
+    },
+    {
+      "name": 18,
+      "count": 14,
+      "avg_addiction": 7.79,
+      "avg_usage": 5.39,
+      "avg_sleep": 5.54,
+      "pct_affected": 85.7
+    }
+  ],
+  "usage_buckets": [
+    {
+      "bucket": "<3h",
+      "count": 43,
+      "avg_addiction": 3.91,
+      "pct_affected": 0.0
+    },
+    {
+      "bucket": "3-4h",
+      "count": 111,
+      "avg_addiction": 4.85,
+      "pct_affected": 18.9
+    },
+    {
+      "bucket": "4-5h",
+      "count": 243,
+      "avg_addiction": 5.98,
+      "pct_affected": 53.5
+    },
+    {
+      "bucket": "5-6h",
+      "count": 158,
+      "avg_addiction": 7.27,
+      "pct_affected": 96.2
+    },
+    {
+      "bucket": "6-7h",
+      "count": 105,
+      "avg_addiction": 8.08,
+      "pct_affected": 100.0
+    },
+    {
+      "bucket": "7h+",
+      "count": 45,
+      "avg_addiction": 8.53,
+      "pct_affected": 100.0
+    }
+  ],
+  "sleep_buckets": [
+    {
+      "bucket": "<5h",
+      "count": 29,
+      "avg_addiction": 8.28,
+      "pct_affected": 100.0
+    },
+    {
+      "bucket": "5-6h",
+      "count": 138,
+      "avg_addiction": 7.96,
+      "pct_affected": 100.0
+    },
+    {
+      "bucket": "6-7h",
+      "count": 192,
+      "avg_addiction": 7.22,
+      "pct_affected": 91.1
+    },
+    {
+      "bucket": "7-8h",
+      "count": 215,
+      "avg_addiction": 5.45,
+      "pct_affected": 37.7
+    },
+    {
+      "bucket": "8h+",
+      "count": 131,
+      "avg_addiction": 4.89,
+      "pct_affected": 22.9
+    }
+  ],
+  "correlations": [
+    {
+      "feature": "Mental_Health_Score",
+      "r": -0.945
+    },
+    {
+      "feature": "Conflicts_Over_Social_Media",
+      "r": 0.934
+    },
+    {
+      "feature": "Avg_Daily_Usage_Hours",
+      "r": 0.832
+    },
+    {
+      "feature": "Sleep_Hours_Per_Night",
+      "r": -0.765
+    },
+    {
+      "feature": "Age",
+      "r": -0.166
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "Mental_Health_Score",
+      "importance": 0.3045
+    },
+    {
+      "feature": "Conflicts_Over_Social_Media",
+      "importance": 0.2213
+    },
+    {
+      "feature": "Most_Used_Platform",
+      "importance": 0.2139
+    },
+    {
+      "feature": "Sleep_Hours_Per_Night",
+      "importance": 0.0836
+    },
+    {
+      "feature": "Academic_Level",
+      "importance": 0.0759
+    },
+    {
+      "feature": "Avg_Daily_Usage_Hours",
+      "importance": 0.0489
+    },
+    {
+      "feature": "Age",
+      "importance": 0.0444
+    },
+    {
+      "feature": "Gender",
+      "importance": 0.0076
+    }
+  ],
+  "model_metrics": {
+    "regression": {
+      "model": "Ridge Linear Regression",
+      "r2": 0.954,
+      "mae": 0.283
+    },
+    "classification": {
+      "model": "Random Forest Classifier",
+      "accuracy": 1.0,
+      "f1": 1.0
+    },
+    "train_rows": 564,
+    "test_rows": 141
+  },
+  "ranges": {
+    "Age": [
+      18.0,
+      24.0
+    ],
+    "Avg_Daily_Usage_Hours": [
+      1.5,
+      8.5
+    ],
+    "Sleep_Hours_Per_Night": [
+      3.8,
+      9.6
+    ],
+    "Mental_Health_Score": [
+      4.0,
+      9.0
+    ],
+    "Conflicts_Over_Social_Media": [
+      0.0,
+      5.0
+    ],
+    "Addicted_Score": [
+      2.0,
+      9.0
+    ]
+  },
+  "options": {
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "academic_level": [
+      "High School",
+      "Undergraduate",
+      "Graduate"
+    ],
+    "platform": [
+      "Instagram",
+      "TikTok",
+      "Facebook",
+      "WhatsApp",
+      "Twitter",
+      "LinkedIn",
+      "WeChat",
+      "Snapchat",
+      "LINE",
+      "KakaoTalk",
+      "VKontakte",
+      "YouTube"
+    ]
+  }
+}

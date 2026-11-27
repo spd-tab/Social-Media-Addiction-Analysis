@@ -1,0 +1,8 @@
+{
+  "name": "Digital Balance — Student Wellness Tracker",
+  "description": "Track daily social media habits, sleep, and mental wellbeing against a 705-student behavioral dataset with personalized risk analysis and what-if simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

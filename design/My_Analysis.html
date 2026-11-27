@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"outline":"#737686","tertiary-container":"#bc4800","on-secondary-container":"#394c84","tertiary":"#943700","inverse-surface":"#2a313d","surface-tint":"#0053db","on-tertiary-fixed-variant":"#7d2d00","surface":"#f9f9ff","secondary-fixed-dim":"#b4c5ff","on-surface-variant":"#434655","surface-variant":"#dce2f3","on-surface":"#151c27","secondary":"#495c95","error-container":"#ffdad6","on-error-container":"#93000a","secondary-fixed":"#dbe1ff","inverse-primary":"#b4c5ff","primary-fixed":"#dbe1ff","surface-container-highest":"#dce2f3","primary-fixed-dim":"#b4c5ff","on-tertiary-fixed":"#360f00","on-primary":"#ffffff","outline-variant":"#c3c6d7","tertiary-fixed":"#ffdbcd","on-primary-container":"#eeefff","on-primary-fixed":"#00174b","surface-container-high":"#e2e8f8","surface-dim":"#d3daea","primary-container":"#2563eb","surface-bright":"#f9f9ff","on-tertiary-container":"#ffede6","on-secondary-fixed":"#00174b","on-tertiary":"#ffffff","inverse-on-surface":"#ebf1ff","tertiary-fixed-dim":"#ffb596","surface-container-lowest":"#ffffff","secondary-container":"#acbfff","primary":"#004ac6","surface-container-low":"#f0f3ff","surface-container":"#e7eefe","on-secondary-fixed-variant":"#31447b","on-primary-fixed-variant":"#003ea8","on-error":"#ffffff","error":"#ba1a1a","on-secondary":"#ffffff","on-background":"#151c27","background":"#f9f9ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-md":"1rem","space-lg":"1.5rem","space-xl":"2rem","gutter":"1rem","margin":"1.25rem","space-xs":"0.25rem","space-sm":"0.5rem"},"fontFamily":{"headline-sm":["Inter"],"body-lg":["Inter"],"body-sm":["Inter"],"label-md":["Inter"],"body-md":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"],"display-metric":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"display-metric-mobile":["Inter"]},"fontSize":{"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.015em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"display-metric":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"display-metric-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><button class="w-11 h-11 -ml-2 flex items-center justify-center text-on-surface hover:text-primary transition-colors" onclick="history.back()"><span class="material-symbols-outlined">arrow_back</span></button><h1 class="font-headline-sm text-headline-sm text-on-surface">Your Analysis</h1></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface"><div class="flex flex-col w-full gap-space-md pb-space-lg">
+<!-- Top Score Gauge Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col items-center text-center">
+<div class="relative w-36 h-36 flex items-center justify-center mb-space-sm">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 120 120">
+<circle cx="60" cy="60" fill="none" r="52" stroke="#E5E7EB" stroke-width="6"></circle>
+<circle cx="60" cy="60" fill="none" r="52" stroke="#EA580C" stroke-dasharray="326.7" stroke-dashoffset="84.9" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-display-metric-mobile text-display-metric-mobile text-tertiary-container">7.4</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">/ 10</span>
+</div>
+</div>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md mb-space-xs">High</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Higher than <span class="font-title-md text-title-md text-on-surface">92%</span> of students</p>
+</div>
+<!-- 1. Academic impact -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="font-title-md text-title-md text-on-surface">Academic impact</h2>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">Likely affected</span>
+</div>
+<div class="w-full h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-container rounded-full" style="width: 78%;"></div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>0%</span>
+<span>78% probability</span>
+<span>100%</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Your current usage pattern strongly correlates with reduced study focus.</p>
+</div>
+<!-- 2. You vs average (Radar chart) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="font-title-md text-title-md text-on-surface">You vs average</h2>
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm">
+<span class="flex items-center gap-1 text-on-surface"><span class="w-2 h-2 rounded-full bg-primary-container"></span>You</span>
+<span class="flex items-center gap-1 text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-surface-variant"></span>Avg</span>
+</div>
+</div>
+<div class="flex justify-center py-space-xs">
+<svg class="w-56 h-52" viewbox="0 0 220 200">
+<!-- Grid pentagons -->
+<polygon fill="none" points="110,25 186,80 157,170 63,170 34,80" stroke="#E5E7EB" stroke-width="1"></polygon>
+<polygon fill="none" points="110,50 161,87 141,147 79,147 59,87" stroke="#E5E7EB" stroke-width="1"></polygon>
+<polygon fill="none" points="110,75 135,93 126,123 94,123 85,93" stroke="#E5E7EB" stroke-width="1"></polygon>
+<!-- Axes -->
+<line stroke="#E5E7EB" stroke-width="1" x1="110" x2="110" y1="100" y2="25"></line>
+<line stroke="#E5E7EB" stroke-width="1" x1="110" x2="186" y1="100" y2="80"></line>
+<line stroke="#E5E7EB" stroke-width="1" x1="110" x2="157" y1="100" y2="170"></line>
+<line stroke="#E5E7EB" stroke-width="1" x1="110" x2="63" y1="100" y2="170"></line>
+<line stroke="#E5E7EB" stroke-width="1" x1="110" x2="34" y1="100" y2="80"></line>
+<!-- Dataset average -->
+<polygon fill="#D1D5DB" fill-opacity="0.25" points="110,60 150,87 136,138 84,138 70,87" stroke="#D1D5DB" stroke-width="2"></polygon>
+<!-- You -->
+<polygon fill="#2563EB" fill-opacity="0.2" points="110,34 172,82 148,158 70,155 44,83" stroke="#2563EB" stroke-width="2"></polygon>
+<!-- Labels -->
+<text fill="#434655" font-family="Inter" font-size="10" text-anchor="middle" x="110" y="15">Usage</text>
+<text fill="#434655" font-family="Inter" font-size="10" text-anchor="start" x="192" y="83">Sleep</text>
+<text fill="#434655" font-family="Inter" font-size="10" text-anchor="middle" x="165" y="185">Mental</text>
+<text fill="#434655" font-family="Inter" font-size="10" text-anchor="middle" x="55" y="185">Conflicts</text>
+<text fill="#434655" font-family="Inter" font-size="10" text-anchor="end" x="28" y="83">Addiction</text>
+</svg>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Usage and addiction scores sit well above the dataset average.</p>
+</div>
+<!-- 3. Comparison (Grouped horizontal bars) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<h2 class="font-title-md text-title-md text-on-surface">Comparison</h2>
+<div class="flex flex-col gap-space-sm">
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-on-surface">You</span>
+<span class="text-primary-container">7.4</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 74%;"></div>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">Dataset average</span>
+<span class="text-on-surface-variant">4.9</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-surface-variant rounded-full" style="width: 49%;"></div>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">Same academic level</span>
+<span class="text-on-surface-variant">5.3</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container rounded-full" style="width: 53%;"></div>
+</div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">You score 2.1 points higher than peers at your academic level.</p>
+</div>
+<!-- 4. If you change your usage -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<h2 class="font-title-md text-title-md text-on-surface">If you change your usage</h2>
+<svg class="w-full h-36" viewbox="0 0 280 120">
+<line stroke="#E5E7EB" stroke-width="1" x1="28" x2="270" y1="20" y2="20"></line>
+<line stroke="#E5E7EB" stroke-width="1" x1="28" x2="270" y1="55" y2="55"></line>
+<line stroke="#E5E7EB" stroke-width="1" x1="28" x2="270" y1="90" y2="90"></line>
+<polyline fill="none" points="28,88 58,82 88,73 118,62 148,50 178,40 208,32 238,26 268,22" stroke="#2563EB" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></polyline>
+<!-- Marker at 5.8h -->
+<line stroke="#EA580C" stroke-dasharray="3 3" stroke-width="1.5" x1="172" x2="172" y1="15" y2="95"></line>
+<circle cx="172" cy="42" fill="#2563EB" r="4.5" stroke="#FFFFFF" stroke-width="1.5"></circle>
+<text fill="#EA580C" font-family="Inter" font-size="9" font-weight="600" text-anchor="middle" x="172" y="12">You: 5.8h</text>
+<!-- X axis labels -->
+<text fill="#6B7280" font-family="Inter" font-size="9" text-anchor="middle" x="28" y="108">1h</text>
+<text fill="#6B7280" font-family="Inter" font-size="9" text-anchor="middle" x="88" y="108">3h</text>
+<text fill="#6B7280" font-family="Inter" font-size="9" text-anchor="middle" x="148" y="108">5h</text>
+<text fill="#6B7280" font-family="Inter" font-size="9" text-anchor="middle" x="208" y="108">7h</text>
+<text fill="#6B7280" font-family="Inter" font-size="9" text-anchor="middle" x="268" y="108">9h</text>
+</svg>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cutting daily usage from 5.8h to 3.8h drops your predicted score by 1.3 points.</p>
+</div>
+<!-- 5. Sleep vs score -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<h2 class="font-title-md text-title-md text-on-surface">Sleep vs score</h2>
+<svg class="w-full h-36" viewbox="0 0 280 120">
+<line stroke="#E5E7EB" stroke-width="1" x1="28" x2="270" y1="20" y2="20"></line>
+<line stroke="#E5E7EB" stroke-width="1" x1="28" x2="270" y1="55" y2="55"></line>
+<line stroke="#E5E7EB" stroke-width="1" x1="28" x2="270" y1="90" y2="90"></line>
+<polyline fill="none" points="28,24 68,30 108,42 148,58 188,72 228,82 268,88" stroke="#2563EB" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></polyline>
+<!-- Marker at 6.2h -->
+<line stroke="#EA580C" stroke-dasharray="3 3" stroke-width="1.5" x1="120" x2="120" y1="15" y2="95"></line>
+<circle cx="120" cy="47" fill="#2563EB" r="4.5" stroke="#FFFFFF" stroke-width="1.5"></circle>
+<text fill="#EA580C" font-family="Inter" font-size="9" font-weight="600" text-anchor="middle" x="120" y="12">You: 6.2h</text>
+<!-- X axis labels -->
+<text fill="#6B7280" font-family="Inter" font-size="9" text-anchor="middle" x="28" y="108">4h</text>
+<text fill="#6B7280" font-family="Inter" font-size="9" text-anchor="middle" x="88" y="108">5.5h</text>
+<text fill="#6B7280" font-family="Inter" font-size="9" text-anchor="middle" x="148" y="108">7h</text>
+<text fill="#6B7280" font-family="Inter" font-size="9" text-anchor="middle" x="208" y="108">8.5h</text>
+<text fill="#6B7280" font-family="Inter" font-size="9" text-anchor="middle" x="268" y="108">10h</text>
+</svg>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sleeping 7.5h+ is associated with noticeably lower addiction scores.</p>
+</div>
+<!-- 6. What-if scenarios -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<h2 class="font-title-md text-title-md text-on-surface">What-if scenarios</h2>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface w-28 truncate">1h less usage</span>
+<div class="flex-1 h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 68%;"></div>
+</div>
+<div class="flex items-center gap-1 w-20 justify-end">
+<span class="font-label-md text-label-md text-on-surface">6.8</span>
+<span class="font-label-sm text-label-sm flex items-center" style="color: #16A34A;">↓0.6</span>
+</div>
+</div>
+<div class="flex items-center justify-between gap-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface w-28 truncate">2h less usage</span>
+<div class="flex-1 h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 61%;"></div>
+</div>
+<div class="flex items-center gap-1 w-20 justify-end">
+<span class="font-label-md text-label-md text-on-surface">6.1</span>
+<span class="font-label-sm text-label-sm flex items-center" style="color: #16A34A;">↓1.3</span>
+</div>
+</div>
+<div class="flex items-center justify-between gap-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface w-28 truncate">1h more sleep</span>
+<div class="flex-1 h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 69%;"></div>
+</div>
+<div class="flex items-center gap-1 w-20 justify-end">
+<span class="font-label-md text-label-md text-on-surface">6.9</span>
+<span class="font-label-sm text-label-sm flex items-center" style="color: #16A34A;">↓0.5</span>
+</div>
+</div>
+<div class="flex items-center justify-between gap-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface w-28 truncate">Fewer conflicts</span>
+<div class="flex-1 h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 66%;"></div>
+</div>
+<div class="flex items-center gap-1 w-20 justify-end">
+<span class="font-label-md text-label-md text-on-surface">6.6</span>
+<span class="font-label-sm text-label-sm flex items-center" style="color: #16A34A;">↓0.8</span>
+</div>
+</div>
+<div class="flex items-center justify-between gap-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface w-28 truncate font-medium">All together</span>
+<div class="flex-1 h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 50%;"></div>
+</div>
+<div class="flex items-center gap-1 w-20 justify-end">
+<span class="font-label-md text-label-md text-on-surface">5.0</span>
+<span class="font-label-sm text-label-sm flex items-center" style="color: #16A34A;">↓2.4</span>
+</div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Combining smaller habits lowers your score into the moderate range.</p>
+</div>
+<!-- 7. Your platform -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="font-title-md text-title-md text-on-surface">Your platform</h2>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">TikTok</span>
+</div>
+<div class="grid grid-cols-3 gap-space-sm text-center py-space-xs">
+<div class="bg-surface-container-low rounded-lg p-space-sm">
+<div class="font-headline-sm text-headline-sm text-on-surface">7.4</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Avg score</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm">
+<div class="font-headline-sm text-headline-sm text-on-surface">3 of 12</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Rank</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm">
+<div class="font-headline-sm text-headline-sm text-on-surface">1,420</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Users</div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">TikTok ranks 3rd highest in average addiction score among 12 platforms.</p>
+</div>
+<!-- 8. Students like you -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<h2 class="font-title-md text-title-md text-on-surface">Students like you</h2>
+<div class="flex items-center justify-between bg-surface-container-low rounded-lg p-space-md">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">61 students</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">with similar habits</span>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-primary-container">8.1</span>
+<div class="font-label-sm text-label-sm text-on-surface-variant">average score</div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">You are slightly below the average score of peers with matching routines.</p>
+</div>
+<!-- 9. Personalised insights -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<h2 class="font-title-md text-title-md text-on-surface">Personalised insights</h2>
+<ul class="flex flex-col gap-space-sm">
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[20px] shrink-0">bedtime</span>
+<span class="font-body-sm text-body-sm text-on-surface">Keep your phone outside the bedroom 30 minutes before sleep.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[20px] shrink-0">timer</span>
+<span class="font-body-sm text-body-sm text-on-surface">Set a 45-minute daily app timer on TikTok to trim late-night scrolling.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[20px] shrink-0">notifications_off</span>
+<span class="font-body-sm text-body-sm text-on-surface">Batch notifications during study blocks to reduce task switching.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[20px] shrink-0">forum</span>
+<span class="font-body-sm text-body-sm text-on-surface">Schedule offline catch-ups to ease social conflicts around screen time.</span>
+</li>
+</ul>
+</div>
+<!-- Bottom Action Buttons -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<button class="w-full py-3 rounded-lg bg-primary-container text-on-primary font-title-md text-title-md transition-opacity" id="saveBtn" onclick="const b=this; b.textContent='Saved to profile'; b.classList.add('opacity-90');">Save to profile</button>
+<button class="w-full py-3 rounded-lg bg-surface-container-lowest text-on-surface font-title-md text-title-md shadow-sm" onclick="history.back()">Re-check</button>
+</div>
+<!-- Disclaimer -->
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center px-space-md">Educational analysis from a survey dataset, not a medical diagnosis.</p>
+</div></main></body></html>

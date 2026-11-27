@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"outline":"#737686","tertiary-container":"#bc4800","on-secondary-container":"#394c84","tertiary":"#943700","inverse-surface":"#2a313d","surface-tint":"#0053db","on-tertiary-fixed-variant":"#7d2d00","surface":"#f9f9ff","secondary-fixed-dim":"#b4c5ff","on-surface-variant":"#434655","surface-variant":"#dce2f3","on-surface":"#151c27","secondary":"#495c95","error-container":"#ffdad6","on-error-container":"#93000a","secondary-fixed":"#dbe1ff","inverse-primary":"#b4c5ff","primary-fixed":"#dbe1ff","surface-container-highest":"#dce2f3","primary-fixed-dim":"#b4c5ff","on-tertiary-fixed":"#360f00","on-primary":"#ffffff","outline-variant":"#c3c6d7","tertiary-fixed":"#ffdbcd","on-primary-container":"#eeefff","on-primary-fixed":"#00174b","surface-container-high":"#e2e8f8","surface-dim":"#d3daea","primary-container":"#2563eb","surface-bright":"#f9f9ff","on-tertiary-container":"#ffede6","on-secondary-fixed":"#00174b","on-tertiary":"#ffffff","inverse-on-surface":"#ebf1ff","tertiary-fixed-dim":"#ffb596","surface-container-lowest":"#ffffff","secondary-container":"#acbfff","primary":"#004ac6","surface-container-low":"#f0f3ff","surface-container":"#e7eefe","on-secondary-fixed-variant":"#31447b","on-primary-fixed-variant":"#003ea8","on-error":"#ffffff","error":"#ba1a1a","on-secondary":"#ffffff","on-background":"#151c27","background":"#f9f9ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-md":"1rem","space-lg":"1.5rem","space-xl":"2rem","gutter":"1rem","margin":"1.25rem","space-xs":"0.25rem","space-sm":"0.5rem"},"fontFamily":{"headline-sm":["Inter"],"body-lg":["Inter"],"body-sm":["Inter"],"label-md":["Inter"],"body-md":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"],"display-metric":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"display-metric-mobile":["Inter"]},"fontSize":{"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.015em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"display-metric":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"display-metric-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><h1 class="font-headline-sm text-headline-sm text-on-surface">Home</h1><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-20 bg-surface"><div class="flex flex-col w-full gap-space-md pb-space-md">
+<!-- Greeting -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex flex-col gap-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface">Hi, Elena</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Your latest check-in</p>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-low text-on-secondary-fixed-variant px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span class="font-label-sm text-label-sm">Today</span>
+</div>
+</div>
+<!-- Score Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-lg">
+<!-- Thin Circular Gauge -->
+<div class="relative w-28 h-28 shrink-0 flex items-center justify-center">
+<svg aria-hidden="true" class="w-full h-full -rotate-90" viewbox="0 0 100 100">
+<circle class="text-surface-variant" cx="50" cy="50" fill="none" r="42" stroke="currentColor" stroke-width="6"></circle>
+<circle class="text-tertiary-container transition-all duration-700 ease-out" cx="50" cy="50" fill="none" r="42" stroke="currentColor" stroke-dasharray="263.89" stroke-dashoffset="68.61" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-display-metric-mobile text-display-metric-mobile text-tertiary-container leading-none">7.4</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">/ 10</span>
+</div>
+</div>
+<!-- Score Details -->
+<div class="flex flex-col items-start gap-space-sm min-w-0">
+<span class="inline-flex items-center gap-1.5 bg-tertiary-container/10 text-tertiary-container px-3 py-1 rounded-full font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+          High
+        </span>
+<p class="font-body-md text-body-md text-on-surface">
+          Usage is above your usual baseline today.
+        </p>
+<div class="inline-flex items-center gap-1.5 bg-surface-container-low text-on-surface-variant px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px] text-primary-container">smartphone</span>
+<span class="font-label-sm text-label-sm truncate">Most used: TikTok</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 2x2 Stat Cards Grid -->
+<div class="grid grid-cols-2 gap-gutter">
+<!-- Daily usage -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Daily usage</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">schedule</span>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface mt-space-xs">5.8 hrs</span>
+<div class="flex items-center gap-0.5 text-tertiary-container">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+<span class="font-label-sm text-label-sm">+1.4h vs avg</span>
+</div>
+</div>
+<!-- Sleep -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Sleep</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">bedtime</span>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface mt-space-xs">6.2 hrs</span>
+<div class="flex items-center gap-0.5 text-tertiary-container">
+<span class="material-symbols-outlined text-[14px]">arrow_downward</span>
+<span class="font-label-sm text-label-sm">-0.7h vs avg</span>
+</div>
+</div>
+<!-- Mental health -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Mental health</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">mood</span>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface mt-space-xs">5.5 /10</span>
+<div class="flex items-center gap-0.5 text-tertiary-container">
+<span class="material-symbols-outlined text-[14px]">arrow_downward</span>
+<span class="font-label-sm text-label-sm">-0.8 vs avg</span>
+</div>
+</div>
+<!-- Conflicts -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Conflicts</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">forum</span>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface mt-space-xs">3</span>
+<div class="flex items-center gap-0.5 text-tertiary-container">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+<span class="font-label-sm text-label-sm">+1.1 vs avg</span>
+</div>
+</div>
+</div>
+<!-- Score History Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md text-on-surface">Score history</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Last 7 check-ins</span>
+</div>
+<div class="w-full pt-space-xs">
+<svg aria-label="Score history line chart" class="w-full h-28 overflow-visible" viewbox="0 0 280 90">
+<!-- Subtle horizontal gridlines -->
+<line class="text-surface-variant" stroke="currentColor" stroke-width="1" x1="0" x2="280" y1="15" y2="15"></line>
+<line class="text-surface-variant" stroke="currentColor" stroke-width="1" x1="0" x2="280" y1="45" y2="45"></line>
+<line class="text-surface-variant" stroke="currentColor" stroke-width="1" x1="0" x2="280" y1="75" y2="75"></line>
+<!-- Line chart (no fill) -->
+<polyline class="text-primary-container" fill="none" points="10,62 53,54 96,58 140,44 183,48 226,32 270,22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></polyline>
+<!-- Data points -->
+<circle class="text-primary-container" cx="10" cy="62" fill="currentColor" r="3.5"></circle>
+<circle class="text-primary-container" cx="53" cy="54" fill="currentColor" r="3.5"></circle>
+<circle class="text-primary-container" cx="96" cy="58" fill="currentColor" r="3.5"></circle>
+<circle class="text-primary-container" cx="140" cy="44" fill="currentColor" r="3.5"></circle>
+<circle class="text-primary-container" cx="183" cy="48" fill="currentColor" r="3.5"></circle>
+<circle class="text-primary-container" cx="226" cy="32" fill="currentColor" r="3.5"></circle>
+<circle class="text-primary-container" cx="270" cy="22" fill="currentColor" r="4.5"></circle>
+</svg>
+<div class="flex justify-between px-1 mt-1 text-on-surface-variant font-label-sm text-label-sm">
+<span>Mon</span>
+<span>Tue</span>
+<span>Wed</span>
+<span>Thu</span>
+<span>Fri</span>
+<span>Sat</span>
+<span class="text-on-surface">Today</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-space-xs">
+      Your score has trended upward over the last 3 check-ins.
+    </p>
+</div>
+<!-- Quick Insight Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px] text-primary-container">lightbulb</span>
+</div>
+<div class="flex flex-col gap-0.5 min-w-0">
+<span class="font-label-md text-label-md text-on-surface-variant">Quick insight</span>
+<p class="font-body-md text-body-md text-on-surface">
+        Late-night TikTok sessions often coincide with shorter sleep and lower next-day mood.
+      </p>
+</div>
+</div>
+<!-- Primary CTA Button -->
+<button class="w-full bg-primary-container text-on-primary rounded-lg py-3.5 px-space-lg font-title-md text-title-md shadow-sm flex items-center justify-center gap-space-sm active:scale-[0.99] transition-transform" id="new-checkin-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+<span>New check-in</span>
+</button>
+</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-primary"><div class="flex justify-around items-center h-16 px-space-sm"><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] w-16 h-16 transition-colors text-primary" data-path="home" href="#"><span class="material-symbols-outlined">home</span><span class="font-label-sm text-label-sm">Home</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="check-in" href="#"><span class="material-symbols-outlined">check_circle</span><span class="font-label-sm text-label-sm">Check-in</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="insights" href="#"><span class="material-symbols-outlined">insights</span><span class="font-label-sm text-label-sm">Insights</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined">person</span><span class="font-label-sm text-label-sm">Profile</span></a></div></nav></body></html>

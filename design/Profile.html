@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"outline":"#737686","tertiary-container":"#bc4800","on-secondary-container":"#394c84","tertiary":"#943700","inverse-surface":"#2a313d","surface-tint":"#0053db","on-tertiary-fixed-variant":"#7d2d00","surface":"#f9f9ff","secondary-fixed-dim":"#b4c5ff","on-surface-variant":"#434655","surface-variant":"#dce2f3","on-surface":"#151c27","secondary":"#495c95","error-container":"#ffdad6","on-error-container":"#93000a","secondary-fixed":"#dbe1ff","inverse-primary":"#b4c5ff","primary-fixed":"#dbe1ff","surface-container-highest":"#dce2f3","primary-fixed-dim":"#b4c5ff","on-tertiary-fixed":"#360f00","on-primary":"#ffffff","outline-variant":"#c3c6d7","tertiary-fixed":"#ffdbcd","on-primary-container":"#eeefff","on-primary-fixed":"#00174b","surface-container-high":"#e2e8f8","surface-dim":"#d3daea","primary-container":"#2563eb","surface-bright":"#f9f9ff","on-tertiary-container":"#ffede6","on-secondary-fixed":"#00174b","on-tertiary":"#ffffff","inverse-on-surface":"#ebf1ff","tertiary-fixed-dim":"#ffb596","surface-container-lowest":"#ffffff","secondary-container":"#acbfff","primary":"#004ac6","surface-container-low":"#f0f3ff","surface-container":"#e7eefe","on-secondary-fixed-variant":"#31447b","on-primary-fixed-variant":"#003ea8","on-error":"#ffffff","error":"#ba1a1a","on-secondary":"#ffffff","on-background":"#151c27","background":"#f9f9ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-md":"1rem","space-lg":"1.5rem","space-xl":"2rem","gutter":"1rem","margin":"1.25rem","space-xs":"0.25rem","space-sm":"0.5rem"},"fontFamily":{"headline-sm":["Inter"],"body-lg":["Inter"],"body-sm":["Inter"],"label-md":["Inter"],"body-md":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"],"display-metric":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"display-metric-mobile":["Inter"]},"fontSize":{"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.015em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"display-metric":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"display-metric-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><h1 class="font-headline-sm text-headline-sm text-on-surface">Profile</h1><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-20 bg-surface"><div class="flex flex-col w-full gap-space-lg pt-space-md pb-space-xl">
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-16 h-16 rounded-full bg-primary-fixed flex items-center justify-center shrink-0">
+<span class="font-headline-md text-headline-md text-primary-container">ER</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center gap-space-xs">
+<input aria-label="Display name" class="font-headline-sm text-headline-sm text-on-surface bg-transparent focus:outline-none w-full truncate rounded-lg px-space-xs -ml-space-xs transition-colors" id="display-name-input" readonly="" type="text" value="Elena"/>
+<button aria-label="Edit display name" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary-container hover:bg-surface-container-low transition-colors shrink-0" id="edit-name-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Local wellness profile</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-md pt-space-xs">
+<div class="bg-surface-container-low rounded-lg p-space-sm px-space-md flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="age-input">Age</label>
+<input class="font-title-md text-title-md text-on-surface bg-transparent focus:outline-none w-full" id="age-input" max="99" min="13" type="number" value="21"/>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm px-space-md flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="academic-select">Academic level</label>
+<select class="font-title-md text-title-md text-on-surface bg-transparent focus:outline-none w-full truncate" id="academic-select">
+<option value="High School">High School</option>
+<option selected="" value="Undergraduate">Undergraduate</option>
+<option value="Graduate">Graduate</option>
+<option value="Other">Other</option>
+</select>
+</div>
+</div>
+</section>
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-space-xs">
+<h2 class="font-title-md text-title-md text-on-surface">Progress</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Last 5 check-ins</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="w-full h-36 relative">
+<svg aria-label="Score over time line chart" class="w-full h-full overflow-visible" viewbox="0 0 300 120">
+<line stroke="#e2e8f8" stroke-width="1" x1="0" x2="300" y1="20" y2="20"></line>
+<line stroke="#e2e8f8" stroke-width="1" x1="0" x2="300" y1="55" y2="55"></line>
+<line stroke="#e2e8f8" stroke-width="1" x1="0" x2="300" y1="90" y2="90"></line>
+<polyline fill="none" points="20,32 85,44 150,58 215,66 280,78" stroke="#2563eb" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></polyline>
+<circle cx="20" cy="32" fill="#ffffff" r="4" stroke="#2563eb" stroke-width="2.5"></circle>
+<circle cx="85" cy="44" fill="#ffffff" r="4" stroke="#2563eb" stroke-width="2.5"></circle>
+<circle cx="150" cy="58" fill="#ffffff" r="4" stroke="#2563eb" stroke-width="2.5"></circle>
+<circle cx="215" cy="66" fill="#ffffff" r="4" stroke="#2563eb" stroke-width="2.5"></circle>
+<circle cx="280" cy="78" fill="#2563eb" r="4.5" stroke="#ffffff" stroke-width="2"></circle>
+<text class="font-label-sm text-label-sm" fill="#434655" text-anchor="middle" x="20" y="112">May 2</text>
+<text class="font-label-sm text-label-sm" fill="#434655" text-anchor="middle" x="85" y="112">May 6</text>
+<text class="font-label-sm text-label-sm" fill="#434655" text-anchor="middle" x="150" y="112">May 10</text>
+<text class="font-label-sm text-label-sm" fill="#434655" text-anchor="middle" x="215" y="112">May 14</text>
+<text class="font-label-sm text-label-sm" fill="#434655" text-anchor="middle" x="280" y="112">Today</text>
+</svg>
+</div>
+<div class="bg-surface-container-low rounded-lg px-space-md py-space-sm flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px]">trending_down</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Your digital strain score dropped 18 points over the past two weeks.</p>
+</div>
+</div>
+</section>
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-space-xs">
+<h2 class="font-title-md text-title-md text-on-surface">My history</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="history-count">4 saved</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col overflow-hidden" id="history-list">
+<div class="history-item flex items-center justify-between p-space-md gap-space-md transition-opacity">
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface">Today, 9:40 AM</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Score: <strong class="text-on-surface">28</strong> / 100</span>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="px-space-sm py-space-xs rounded-full bg-primary-fixed text-primary-container font-label-md text-label-md">Low</span>
+<button aria-label="Delete analysis" class="delete-history-btn w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+<div class="history-item flex items-center justify-between p-space-md gap-space-md bg-surface-container-low/50 transition-opacity">
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface">May 14, 8:15 PM</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Score: <strong class="text-on-surface">42</strong> / 100</span>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md">Moderate</span>
+<button aria-label="Delete analysis" class="delete-history-btn w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+<div class="history-item flex items-center justify-between p-space-md gap-space-md transition-opacity">
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface">May 10, 10:05 PM</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Score: <strong class="text-on-surface">64</strong> / 100</span>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md">High</span>
+<button aria-label="Delete analysis" class="delete-history-btn w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+<div class="history-item flex items-center justify-between p-space-md gap-space-md bg-surface-container-low/50 transition-opacity">
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface">May 2, 11:30 PM</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Score: <strong class="text-on-surface">79</strong> / 100</span>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<span class="px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-md text-label-md">Severe</span>
+<button aria-label="Delete analysis" class="delete-history-btn w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-error-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+<div class="hidden bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col items-center text-center gap-space-xs" id="empty-history">
+<span class="material-symbols-outlined text-on-surface-variant text-[28px]">history_toggle_off</span>
+<p class="font-body-md text-body-md text-on-surface">No saved analyses yet</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Complete a quick check-in to start tracking your balance.</p>
+</div>
+</section>
+<section class="flex flex-col gap-space-sm">
+<h2 class="font-title-md text-title-md text-on-surface px-space-xs">Settings</h2>
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col overflow-hidden">
+<button class="flex items-center justify-between p-space-md text-left hover:bg-surface-container-low transition-colors" id="api-url-btn" type="button">
+<div class="flex items-center gap-space-md min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">dns</span>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface">API server URL</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate" id="api-url-preview">http://localhost:8000/api</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</button>
+<button class="flex items-center justify-between p-space-md text-left bg-surface-container-low/50 hover:bg-error-container/40 transition-colors" id="clear-data-btn" type="button">
+<div class="flex items-center gap-space-md min-w-0">
+<span class="material-symbols-outlined text-error text-[20px]">delete_sweep</span>
+<span class="font-body-md text-body-md text-error">Clear all data</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</button>
+<button class="flex items-center justify-between p-space-md text-left hover:bg-surface-container-low transition-colors" id="about-btn" type="button">
+<div class="flex items-center gap-space-md min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">info</span>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface">About this project</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Data Science and Analysis mini project</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</button>
+</div>
+</section>
+<div class="flex items-center justify-center gap-space-xs pt-space-xs pb-space-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span class="font-label-md text-label-md">Your data stays on this device.</span>
+</div>
+</div>
+<script>
+  (() => {
+    const nameInput = document.getElementById('display-name-input');
+    const editNameBtn = document.getElementById('edit-name-btn');
+    const editIcon = editNameBtn.querySelector('.material-symbols-outlined');
+    let isEditingName = false;
+
+    editNameBtn.addEventListener('click', () => {
+      isEditingName = !isEditingName;
+      if (isEditingName) {
+        nameInput.removeAttribute('readonly');
+        nameInput.classList.add('bg-surface-container-low');
+        nameInput.focus();
+        nameInput.select();
+        editIcon.textContent = 'check';
+        editNameBtn.classList.add('text-primary-container');
+      } else {
+        nameInput.setAttribute('readonly', 'true');
+        nameInput.classList.remove('bg-surface-container-low');
+        if (!nameInput.value.trim()) nameInput.value = 'Elena';
+        editIcon.textContent = 'edit';
+        editNameBtn.classList.remove('text-primary-container');
+      }
+    });
+
+    const historyList = document.getElementById('history-list');
+    const emptyHistory = document.getElementById('empty-history');
+    const historyCount = document.getElementById('history-count');
+
+    const updateHistoryState = () => {
+      const items = historyList.querySelectorAll('.history-item');
+      historyCount.textContent = `${items.length} saved`;
+      if (items.length === 0) {
+        historyList.classList.add('hidden');
+        emptyHistory.classList.remove('hidden');
+      } else {
+        historyList.classList.remove('hidden');
+        emptyHistory.classList.add('hidden');
+      }
+    };
+
+    historyList.addEventListener('click', (e) => {
+      const btn = e.target.closest('.delete-history-btn');
+      if (!btn) return;
+      const item = btn.closest('.history-item');
+      item.style.opacity = '0';
+      setTimeout(() => {
+        item.remove();
+        updateHistoryState();
+      }, 150);
+    });
+
+    document.getElementById('clear-data-btn').addEventListener('click', () => {
+      const items = historyList.querySelectorAll('.history-item');
+      items.forEach((item) => item.remove());
+      updateHistoryState();
+    });
+
+    document.getElementById('api-url-btn').addEventListener('click', () => {
+      const preview = document.getElementById('api-url-preview');
+      const nextUrl = window.prompt('Enter API server URL:', preview.textContent);
+      if (nextUrl && nextUrl.trim()) {
+        preview.textContent = nextUrl.trim();
+      }
+    });
+
+    document.getElementById('about-btn').addEventListener('click', () => {
+      window.alert('Digital Wellness Tracker\nData Science and Analysis mini project.\nAll check-ins and scores are processed locally.');
+    });
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-primary"><div class="flex justify-around items-center h-16 px-space-sm"><a class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined">home</span><span class="font-label-sm text-label-sm">Home</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="check-in" href="#"><span class="material-symbols-outlined">check_circle</span><span class="font-label-sm text-label-sm">Check-in</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] w-16 h-16 text-on-surface-variant hover:text-on-surface transition-colors" data-path="insights" href="#"><span class="material-symbols-outlined">insights</span><span class="font-label-sm text-label-sm">Insights</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] w-16 h-16 transition-colors text-primary" data-path="profile" href="#"><span class="material-symbols-outlined">person</span><span class="font-label-sm text-label-sm">Profile</span></a></div></nav></body></html>
