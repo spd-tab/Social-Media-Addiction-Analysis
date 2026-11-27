@@ -64,19 +64,25 @@ export const MyAnalysisView: React.FC<MyAnalysisViewProps> = ({
     );
   }
 
-  const {
-    addiction,
-    academic_impact,
-    comparisons,
-    radar,
-    usage_curve,
-    sleep_curve,
-    what_if,
-    platform,
-    similar_users,
-    same_risk_level,
-    insights,
-  } = analysis;
+  const addiction = analysis.addiction ?? {
+    score: 0,
+    level: 'Unknown',
+    percentile: 0,
+    dataset_avg: 0,
+  };
+  const academic_impact = analysis.academic_impact ?? {
+    probability: 0,
+    label: 'Unavailable',
+  };
+  const comparisons = Array.isArray(analysis.comparisons) ? analysis.comparisons : [];
+  const radar = analysis.radar ?? { labels: [], you: [], dataset_avg: [] };
+  const usage_curve = Array.isArray(analysis.usage_curve) ? analysis.usage_curve : [];
+  const sleep_curve = Array.isArray(analysis.sleep_curve) ? analysis.sleep_curve : [];
+  const what_if = Array.isArray(analysis.what_if) ? analysis.what_if : [];
+  const platform = analysis.platform ?? null;
+  const similar_users = analysis.similar_users ?? null;
+  const same_risk_level = analysis.same_risk_level ?? null;
+  const insights = Array.isArray(analysis.insights) ? analysis.insights : [];
 
   const palette = getRiskPalette(addiction.level);
   const gaugeR = 52;

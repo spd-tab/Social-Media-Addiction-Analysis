@@ -1,4 +1,4 @@
-export const BASE_URL = 'http://localhost:5000';
+export const BASE_URL = 'https://social-media-addiction-analysis.onrender.com';
 
 export function normalizeBaseUrl(raw: string): string {
   const trimmed = raw.trim();

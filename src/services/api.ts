@@ -32,6 +32,25 @@ export class ApiConnectionError extends Error {
   }
 }
 
+const VALID_OPTIONS = {
+  genders: ['Female', 'Male'],
+  academic_levels: ['High School', 'Undergraduate', 'Graduate'],
+  platforms: [
+    'Instagram',
+    'TikTok',
+    'Facebook',
+    'WhatsApp',
+    'Twitter',
+    'LinkedIn',
+    'WeChat',
+    'Snapchat',
+    'LINE',
+    'KakaoTalk',
+    'VKontakte',
+    'YouTube',
+  ],
+} as const;
+
 async function requestJson<T>(
   baseUrl: string,
   path: string,
@@ -111,26 +130,59 @@ function parseLimit(
 ): NumericLimit {
   for (const key of keys) {
     const candidate = source[key];
+    let min: number | undefined;
+    let max: number | undefined;
+    let step = fallback.step;
+    let defaultValue = fallback.default;
+
     if (candidate && typeof candidate === 'object') {
-      const rec = candidate as Record<string, unknown>;
-      const min = typeof rec.min === 'number' ? rec.min : fallback.min;
-      const max = typeof rec.max === 'number' ? rec.max : fallback.max;
-      const step = typeof rec.step === 'number' ? rec.step : fallback.step;
-      const def = typeof rec.default === 'number' ? rec.default : fallback.default;
-      return { min, max, step, default: def };
+      if (Array.isArray(candidate)) {
+        min = Number(candidate[0]);
+        max = Number(candidate[1]);
+      } else {
+        const rec = candidate as Record<string, unknown>;
+        min = Number(rec.min);
+        max = Number(rec.max);
+        step = typeof rec.step === 'number' && rec.step > 0 ? rec.step : step;
+        defaultValue =
+          typeof rec.default === 'number' && Number.isFinite(rec.default)
+            ? rec.default
+            : defaultValue;
+      }
+
+      if (Number.isFinite(min) && Number.isFinite(max)) {
+        const boundedMin = Math.max(fallback.min, min);
+        const boundedMax = Math.min(fallback.max, max);
+        if (boundedMin <= boundedMax) {
+          const value = Number.isFinite(defaultValue) ? defaultValue! : boundedMin;
+          return {
+            min: boundedMin,
+            max: boundedMax,
+            step,
+            default: Math.max(boundedMin, Math.min(boundedMax, value)),
+          };
+        }
+      }
     }
   }
   return fallback;
 }
 
-function parseStringArray(source: Record<string, unknown>, keys: string[]): string[] {
+function parseStringArray(
+  source: Record<string, unknown>,
+  keys: string[],
+  allowedValues: readonly string[]
+): string[] {
   for (const key of keys) {
     const val = source[key];
     if (Array.isArray(val) && val.length > 0) {
-      return val.map((item) => String(item));
+      const validValues = [
+        ...new Set(val.map(String).filter((item) => allowedValues.includes(item))),
+      ];
+      if (validValues.length > 0) return validValues;
     }
   }
-  return [];
+  return [...allowedValues];
 }
 
 export async function getOptions(baseUrl: string): Promise<ApiOptionsResponse> {
@@ -138,6 +190,10 @@ export async function getOptions(baseUrl: string): Promise<ApiOptionsResponse> {
     method: 'GET',
   });
 
+  const optionsObj =
+    raw.options && typeof raw.options === 'object'
+      ? (raw.options as Record<string, unknown>)
+      : raw;
   const limitsObj =
     raw.limits && typeof raw.limits === 'object'
       ? (raw.limits as Record<string, unknown>)
@@ -146,29 +202,32 @@ export async function getOptions(baseUrl: string): Promise<ApiOptionsResponse> {
         : raw;
 
   return {
-    genders: parseStringArray(raw, ['genders', 'gender', 'gender_options']),
-    academic_levels: parseStringArray(raw, [
-      'academic_levels',
-      'academic_level',
-      'academic_level_options',
-    ]),
-    platforms: parseStringArray(raw, [
-      'platforms',
-      'most_used_platform',
-      'most_used_platforms',
-      'platform_options',
-    ]),
+    genders: parseStringArray(
+      optionsObj,
+      ['genders', 'gender', 'gender_options'],
+      VALID_OPTIONS.genders
+    ),
+    academic_levels: parseStringArray(
+      optionsObj,
+      ['academic_levels', 'academic_level', 'academic_level_options'],
+      VALID_OPTIONS.academic_levels
+    ),
+    platforms: parseStringArray(
+      optionsObj,
+      ['platforms', 'platform', 'most_used_platform', 'most_used_platforms', 'platform_options'],
+      VALID_OPTIONS.platforms
+    ),
     limits: {
-      age: parseLimit(limitsObj, ['age'], { min: 18, max: 60, step: 1, default: 21 }),
+      age: parseLimit(limitsObj, ['age'], { min: 13, max: 60, step: 1, default: 21 }),
       avg_daily_usage_hours: parseLimit(
         limitsObj,
         ['avg_daily_usage_hours', 'daily_usage_hours', 'usage_hours', 'usage'],
-        { min: 0, max: 12, step: 0.1, default: 5.0 }
+        { min: 0, max: 16, step: 0.1, default: 5.0 }
       ),
       sleep_hours_per_night: parseLimit(
         limitsObj,
         ['sleep_hours_per_night', 'sleep_hours', 'sleep'],
-        { min: 3, max: 10, step: 0.1, default: 7.0 }
+        { min: 2, max: 12, step: 0.1, default: 7.0 }
       ),
       mental_health_score: parseLimit(
         limitsObj,
@@ -178,7 +237,7 @@ export async function getOptions(baseUrl: string): Promise<ApiOptionsResponse> {
       conflicts_over_social_media: parseLimit(
         limitsObj,
         ['conflicts_over_social_media', 'conflicts'],
-        { min: 0, max: 5, step: 1, default: 2 }
+        { min: 0, max: 10, step: 1, default: 2 }
       ),
     },
   };

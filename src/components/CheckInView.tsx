@@ -21,7 +21,8 @@ interface CheckInViewProps {
 }
 
 function clampValue(val: number, min: number, max: number): number {
-  return Math.max(min, Math.min(max, val));
+  const finiteValue = Number.isFinite(val) ? val : min;
+  return Math.max(min, Math.min(max, finiteValue));
 }
 
 export const CheckInView: React.FC<CheckInViewProps> = ({
@@ -115,17 +116,48 @@ export const CheckInView: React.FC<CheckInViewProps> = ({
     fetchOptionsData();
   }, [fetchOptionsData]);
 
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!form) return;
+  const submitAnalysis = async () => {
+    if (!form || !options || submitting) return;
+
+    const { limits } = options;
+    const payload: AnalyzeRequestPayload = {
+      age: clampValue(Number(form.age), limits.age.min, limits.age.max),
+      gender: options.genders.includes(form.gender) ? form.gender : options.genders[0],
+      academic_level: options.academic_levels.includes(form.academic_level)
+        ? form.academic_level
+        : options.academic_levels[0],
+      avg_daily_usage_hours: clampValue(
+        Number(form.avg_daily_usage_hours),
+        limits.avg_daily_usage_hours.min,
+        limits.avg_daily_usage_hours.max
+      ),
+      most_used_platform: options.platforms.includes(form.most_used_platform)
+        ? form.most_used_platform
+        : options.platforms[0],
+      sleep_hours_per_night: clampValue(
+        Number(form.sleep_hours_per_night),
+        limits.sleep_hours_per_night.min,
+        limits.sleep_hours_per_night.max
+      ),
+      mental_health_score: clampValue(
+        Number(form.mental_health_score),
+        limits.mental_health_score.min,
+        limits.mental_health_score.max
+      ),
+      conflicts_over_social_media: clampValue(
+        Number(form.conflicts_over_social_media),
+        limits.conflicts_over_social_media.min,
+        limits.conflicts_over_social_media.max
+      ),
+    };
 
     setSubmitting(true);
     setValidationErrors([]);
     setSubmitConnectionError(null);
 
     try {
-      const response = await postAnalyze(apiUrl, form);
-      onAnalysisComplete(form, response);
+      const response = await postAnalyze(apiUrl, payload);
+      onAnalysisComplete(payload, response);
     } catch (err) {
       if (err instanceof ApiValidationError) {
         setValidationErrors(err.details);
@@ -137,6 +169,11 @@ export const CheckInView: React.FC<CheckInViewProps> = ({
     } finally {
       setSubmitting(false);
     }
+  };
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    void submitAnalysis();
   };
 
   if (loadingOptions) {
@@ -530,21 +567,7 @@ export const CheckInView: React.FC<CheckInViewProps> = ({
           apiUrl={apiUrl}
           onRetry={() => {
             setSubmitConnectionError(null);
-            if (form) {
-              setSubmitting(true);
-              postAnalyze(apiUrl, form)
-                .then((res) => onAnalysisComplete(form, res))
-                .catch((err) => {
-                  if (err instanceof ApiValidationError) {
-                    setValidationErrors(err.details);
-                  } else if (err instanceof ApiConnectionError) {
-                    setSubmitConnectionError(err.message);
-                  } else {
-                    setSubmitConnectionError('Unable to reach API.');
-                  }
-                })
-                .finally(() => setSubmitting(false));
-            }
+            void submitAnalysis();
           }}
           onOpenApiSettings={onOpenApiSettings}
           isRetrying={submitting}
